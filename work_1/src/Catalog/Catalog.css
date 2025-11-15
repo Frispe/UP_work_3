@@ -1,0 +1,53 @@
+@import '../cards/ProductCard.css';
+
+.catalog-page {
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    padding-top: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.catalog-header {
+    text-align: center;
+    padding: 20px 20px 20px;
+    background: var(--header-bg);
+    color: var(--header-text);
+    margin-bottom: 40px;
+    margin-top: 40px;
+    border-radius: 40px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.catalog-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+
+.catalog-content {
+    display: flex;
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    flex: 1;
+}
+
+.catalog-products {
+    flex: 1;
+}
+
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}

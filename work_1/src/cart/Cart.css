@@ -1,0 +1,238 @@
+.cart-page {
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    padding-top: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: var(--header-bg);
+    color: var(--header-text);
+    margin-bottom: 40px;
+    margin-top: 40px;
+    border-radius: 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cart-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.cart-header p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.cart-content {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    flex: 1;
+}
+
+.empty {
+    text-align: center;
+    padding: 60px 20px;
+    background: var(--header-bg);
+    color: var(--header-text);
+    border-radius: 30px;
+    font-size: 1.3rem;
+}
+
+.cart-items {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 30px;
+    border: 4px solid var(--primary-color);
+}
+
+.cart-items-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 3px solid var(--primary-color);
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 2px solid var(--primary-color);
+    align-items: center;
+}
+
+.item-name {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.item-price, .item-kolichestvo, .item-total {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.remove-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    width: 120px;
+}
+
+.remove-btn:hover {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--primary-color);
+}
+
+.summa {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 3px solid var(--primary-color);
+    text-align: center;
+}
+
+.total-summa {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+.total-with-discount {
+    font-size: 1.5rem;
+    color: #28a745;
+    margin-top: 10px;
+}
+
+.personal-discount-info {
+    background-color: rgba(40, 167, 69, 0.1);
+    border: 2px solid #28a745;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+    color: #28a745;
+    font-size: 1.1rem;
+}
+
+.product-discount-badge {
+    display: inline-block;
+    background-color: #dc3545;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.price-with-discount {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.original-price-strike {
+    text-decoration: line-through;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.discounted-price {
+    color: #28a745;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.checkout-section {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 2px solid var(--primary-color);
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.payment-method-select {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 200px;
+}
+
+.payment-method-select label {
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.payment-method-select select {
+    padding: 12px 15px;
+    border: 3px solid var(--secondary-color);
+    border-radius: 10px;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.payment-method-select select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    background-color: var(--bg-color);
+}
+
+.payment-method-select select:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.checkout-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: 3px solid var(--primary-color);
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 180px;
+}
+
+.checkout-btn:hover:not(:disabled) {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border-color: var(--primary-color);
+}
+
+.checkout-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

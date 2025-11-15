@@ -1,0 +1,67 @@
+.contacts-page {
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    padding-top: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.contacts-header {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background: var(--header-bg);
+    color: var(--header-text);
+    margin-bottom: 40px;
+    margin-top: 40px;
+    border-radius: 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contacts-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.contacts-header p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.contacts-content {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1;
+}
+
+.contact-card {
+    background: var(--header-bg);
+    color: var(--header-text);
+    padding: 40px 30px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.contact-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.contact-card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin: 10px 0;
+}

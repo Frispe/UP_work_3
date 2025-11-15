@@ -1,0 +1,276 @@
+.admin-panel {
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    padding-top: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-content {
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    flex: 1;
+}
+
+.admin-navigation {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+    background: var(--header-bg);
+    border-radius: 20px;
+}
+
+.admin-nav-btn {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    border: 3px solid var(--secondary-color);
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.admin-nav-btn:hover {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border-color: var(--primary-color);
+}
+
+.admin-nav-btn.active {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+}
+
+.admin-section-content {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 30px;
+    border: 4px solid var(--primary-color);
+}
+
+.admin-section-title {
+    font-size: 2rem;
+    color: var(--text-color);
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.admin-form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding: 20px;
+    background: var(--header-bg);
+    border-radius: 15px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.admin-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.admin-form-group label {
+    color: var(--header-text);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.admin-form-group input,
+.admin-form-group select {
+    padding: 12px 15px;
+    border: 3px solid var(--secondary-color);
+    border-radius: 10px;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.admin-form-group input:focus,
+.admin-form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    background-color: var(--bg-color);
+}
+
+.admin-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: 3px solid var(--primary-color);
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.admin-btn:hover {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border-color: var(--primary-color);
+}
+
+.admin-btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    border: 3px solid var(--secondary-color);
+}
+
+.admin-btn-secondary:hover {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border-color: var(--primary-color);
+}
+
+.admin-btn-danger {
+    background-color: #dc3545;
+    color: white;
+    border: 3px solid #dc3545;
+}
+
+.admin-btn-danger:hover {
+    background-color: #c82333;
+    border-color: #c82333;
+}
+
+.admin-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.admin-btn:disabled:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+}
+
+.admin-btn-secondary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.admin-btn-secondary:disabled:hover {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    border-color: var(--secondary-color);
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.admin-table thead {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+}
+
+.admin-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 700;
+    border-bottom: 3px solid var(--primary-color);
+    vertical-align: middle;
+}
+
+.admin-table td {
+    padding: 15px;
+    border-bottom: 2px solid var(--primary-color);
+    color: var(--text-color);
+    vertical-align: middle;
+}
+
+.admin-table tbody tr:hover {
+    background-color: rgba(16, 46, 74, 0.1);
+}
+
+.admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.admin-table input,
+.admin-table select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 2px solid var(--secondary-color);
+    border-radius: 5px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-size: 0.95rem;
+}
+
+.admin-table input:focus,
+.admin-table select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.admin-table .actions-cell {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 100%;
+    border-bottom: none;
+}
+
+.admin-table .actions-cell button {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-color);
+    font-size: 1.2rem;
+}
+
+.products-cell {
+    max-width: 400px;
+    word-wrap: break-word;
+    font-size: 0.9rem;
+}
+
+
+.admin-input {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: 2px solid var(--primary-color);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.admin-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    background-color: var(--bg-color);
+}
+

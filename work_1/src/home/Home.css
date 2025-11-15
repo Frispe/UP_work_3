@@ -1,0 +1,134 @@
+@import '../cards/ProductCard.css';
+
+.home {
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    padding-top: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.home-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.welcome {
+    text-align: center;
+    padding: 30px 20px 40px;
+    background: var(--header-bg);
+    color: var(--header-text);
+    margin-top: 40px;
+    border-radius: 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.welcome-section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.welcome-section p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.popular-sets {
+    padding: 20px 20px;
+    text-align: center;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.popular-sets h2 {
+    font-size: 2rem;
+    color: var(--text-color);
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.sets-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.catalog-link {
+    display: inline-block;
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid var(--header-bg);
+}
+
+.catalog-link:hover {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.about-section {
+    padding: 60px 20px;
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    text-align: center;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.about-section p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.footer {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    padding: 30px 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.loading-message,
+.error-message,
+.empty-message {
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--text-color);
+}
+
+.error-message {
+    color: #dc3545;
+}

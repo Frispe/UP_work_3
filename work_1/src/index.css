@@ -1,0 +1,37 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --bg-color: #FFF7E6;
+  --text-color: #102E4A;
+  --primary-color: #102E4A;
+  --secondary-color: #FFF7E6;
+  --card-bg: #FFF7E6;
+  --header-bg: #102E4A;
+  --header-text: #FFF7E6;
+}
+
+
+[data-theme="dark"] {
+  --bg-color: #102E4A;
+  --text-color: #FFF7E6;
+  --primary-color: #FFF7E6;
+  --secondary-color: #102E4A;
+  --card-bg: #102E4A;
+  --header-bg: #0f3460;
+  --header-text: #e6e6e6;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
